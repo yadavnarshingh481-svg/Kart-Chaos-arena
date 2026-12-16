@@ -1,0 +1,6 @@
+{
+  "name": "Kart Chaos Arena",
+  "description": "3D Battle Kart Arena with 5 massive 420m x 420m maps, 6 battle weapons, Nuclear Missile strikes, Skull Traps, and live Top 10 Smart K/D Leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
